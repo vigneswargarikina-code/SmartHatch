@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SmartHatch – Hatchery Management System
 
 ## Overview
@@ -99,3 +100,7 @@ SmartHatch/
 
 ## Contact
 For queries, contact the maintainer.
+=======
+# SmartHatch
+A scalable MERN stack hatchery management application with role-based authentication, real-time inventory tracking, financial dashboard, and automated alerts to enhance operational efficiency.
+>>>>>>> 7ba388dcc3d6d458ed1da949f6a62d514e67745e
